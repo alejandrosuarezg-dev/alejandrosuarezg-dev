@@ -3,8 +3,8 @@
 # Alejandro Suárez
 ### **Mechatronics Engineer | Multi-Layer PCB Design (KiCad) & Industrial OT / IIoT Systems**
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Email Badge](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alejandro.suarezg.dev@gmail.com)
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandrosu%C3%A1rezgarc%C3%ADa)
+[![Email Badge](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=alejandro.suarezg.dev@gmail.com)
 [![Location Badge](https://img.shields.io/badge/Location-Bogotá%2C_Colombia-107C41?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 ---
@@ -67,6 +67,6 @@ Experience designing 4-layer PCBs with clean documentation alongside industrial 
 
 ---
 
-📫 **Contact:** [alejandro.suarezg.dev@gmail.com](mailto:alejandro.suarezg.dev@gmail.com)
+📫 **Contact:** [alejandro.suarezg.dev@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=alejandro.suarezg.dev@gmail.com)
 
 </div>
