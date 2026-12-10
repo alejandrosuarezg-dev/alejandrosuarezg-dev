@@ -11,14 +11,14 @@
 
 </div>
 
-## 📌 Executive Summary
+##  Executive Summary
 Mechatronics Engineer focused on **multi-layer PCB design (KiCad)**, **embedded systems**, and **Industrial OT / IIoT architectures**.
 
 Experience designing 4-layer PCBs with clean documentation alongside industrial automation and OT security systems integrating virtual PLCs (Studio 5000 / Logix Emulate), process simulation (Factory I/O), GRAFCET/Ladder control logic, SCADA/HMI dashboards (Node-RED), containerized gateways (Docker, n8n), local LLM semantic validation (Ollama), and MQTT/Azure telemetry.
 
 ---
 
-## 🛠 Technical Stack
+##  Technical Stack
 
 ### Hardware, PCB & Embedded
 ![KiCad](https://img.shields.io/badge/KiCad-Schematics_|_4--Layer_PCB-314CB6?style=flat-square&logo=kicad&logoColor=white)
@@ -31,7 +31,7 @@ Experience designing 4-layer PCBs with clean documentation alongside industrial 
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### 1. Zero-Trust Access & Semantic Validation Architecture for OT Networks
 - **Stack:** Studio 5000 / Logix Emulate, RSLinx Classic, Factory I/O, GRAFCET (Levels 1 & 2), Ladder, Node-RED (with Remote-RED), Docker (`n8n_app`, `n8n_postgres`), n8n, JavaScript, Ollama, Telegram Bot OTP.
@@ -47,19 +47,19 @@ Experience designing 4-layer PCBs with clean documentation alongside industrial 
 
 ---
 
-## 📂 Repository Organization
+##  Repository Organization
 
-- `📁 schematics/` — Schematics and PDF exports.
-- `📁 layout/` — PCB stackup notes, design rules, and KiCad source files.
-- `📁 bom/` — Bill of Materials and component notes.
-- `📁 fabrication/` — Gerbers, drill files, and assembly outputs.
-- `📁 docs/` — Architecture diagrams, GRAFCET/flow notes, and project documentation.
+- `schematics/` — Schematics and PDF exports.
+- `layout/` — PCB stackup notes, design rules, and KiCad source files.
+- ` bom/` — Bill of Materials and component notes.
+- `fabrication/` — Gerbers, drill files, and assembly outputs.
+- ` docs/` — Architecture diagrams, GRAFCET/flow notes, and project documentation.
 
 ---
 
 <div align="center">
 
-### 📊 Availability & Location
+###  Availability & Location
 
 | Focus | Location | Status |
 | :---: | :---: | :---: |
@@ -67,6 +67,6 @@ Experience designing 4-layer PCBs with clean documentation alongside industrial 
 
 ---
 
-📫 **Contact:** [alejandro.suarezg.dev@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=alejandro.suarezg.dev@gmail.com)
+ **Contact:** [alejandro.suarezg.dev@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=alejandro.suarezg.dev@gmail.com)
 
 </div>
