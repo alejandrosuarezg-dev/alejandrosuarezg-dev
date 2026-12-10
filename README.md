@@ -1,9 +1,9 @@
 <div align="center">
 
 # Alejandro Suárez
-### **Mechatronics Engineer | Multi-Layer PCB Design (KiCad) & Industrial Control / Embedded**
+### **Mechatronics Engineer | Multi-Layer PCB Design (KiCad) & Industrial OT / IIoT Systems**
 
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](TU_URL_DE_LINKEDIN_AQUI)
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
 [![Email Badge](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alejandro.suarezg.dev@gmail.com)
 [![Location Badge](https://img.shields.io/badge/Location-Bogotá%2C_Colombia-107C41?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
@@ -12,53 +12,58 @@
 </div>
 
 ## 📌 Executive Summary
-Mechatronics Engineer focused on **multi-layer PCB design (KiCad)**, **embedded systems**, and **industrial automation & control**. 
+Mechatronics Engineer focused on **multi-layer PCB design (KiCad)**, **embedded systems**, and **Industrial OT / IIoT architectures**.
 
-Experienced in schematic capture, PCB layout up to 4 layers, power regulation, and signal routing for microcontroller/embedded applications, alongside a solid engineering background in industrial control logic, sensors/actuators, and process automation. Focused on building clean, well-documented hardware and practical engineering solutions.
-
----
-
-## 🛠 Engineering Tech Stack
-
-### PCB Design & Hardware Development
-![KiCad](https://img.shields.io/badge/KiCad-Schematics_|_PCB_Layout-314CB6?style=flat-square&logo=kicad&logoColor=white)
-![Multi-Layer PCB](https://img.shields.io/badge/PCB_Design-Up_to_4_Layers_|_Mixed_Signal-004088?style=flat-square)
-![Power & Routing](https://img.shields.io/badge/Hardware-Buck/LDO_|_Differential_&_Controlled_Routing-E7352C?style=flat-square)
-![Manufacturing](https://img.shields.io/badge/DFM/DFA-Gerbers_|_BOM_|_Pick_&_Place-107C41?style=flat-square)
-
-### Embedded Systems & Industrial Control
-![Microcontrollers](https://img.shields.io/badge/Embedded-STM32_|_C/C++_|_UART/SPI/I2C/CAN-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Industrial Control](https://img.shields.io/badge/Automation-PLC_Logic_|_Sensors_&_Actuators_|_Process_Control-03234C?style=flat-square)
+Experience designing 4-layer PCBs with clean documentation alongside industrial automation and OT security systems integrating virtual PLCs (Studio 5000 / Logix Emulate), process simulation (Factory I/O), GRAFCET/Ladder control logic, SCADA/HMI dashboards (Node-RED), containerized gateways (Docker, n8n), local LLM semantic validation (Ollama), and MQTT/Azure telemetry.
 
 ---
 
-## ⚡ Core Focus Areas
+## 🛠 Technical Stack
 
-| Area | Tools & Concepts | What I Work On |
-| :--- | :--- | :--- |
-| **Schematic & PCB Layout** | KiCad, 2–4 Layer Boards, DFM/DFA | Component placement, power rails, clean return paths, silkscreen/documentation, and manufacturing outputs. |
-| **Embedded & Hardware Bring-Up** | STM32, C/C++, Serial Buses | Interfacing microcontrollers with sensors, communication peripherals, and power stages. |
-| **Industrial Automation & Control** | PLC Fundamentals, Ladder/Structured Logic, Control Loops | Sequential logic, industrial I/O concepts, process control fundamentals, and system integration. |
+### Hardware, PCB & Embedded
+![KiCad](https://img.shields.io/badge/KiCad-Schematics_|_4--Layer_PCB-314CB6?style=flat-square&logo=kicad&logoColor=white)
+![Hardware](https://img.shields.io/badge/Hardware-Power_Rails_|_Mixed_Signal_|_BOM_&_Gerbers-004088?style=flat-square)
+![Embedded](https://img.shields.io/badge/Embedded-STM32_|_C/C++_|_UART/SPI/I2C-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+### Industrial Control, OT Security & IIoT
+![PLC & SCADA](https://img.shields.io/badge/OT_&_Control-Studio_5000_|_GRAFCET/Ladder_|_Node--RED-E7352C?style=flat-square)
+![IIoT, Cloud & Gateway](https://img.shields.io/badge/IIoT_&_Gateway-MQTT_|_Azure_|_Docker_|_n8n_|_Ollama-107C41?style=flat-square)
 
 ---
 
-## 📂 Repository Structure
+## 🚀 Featured Projects
 
-- `📁 schematics/` — Schematics, PDF exports, and KiCad source files.
-- `📁 layout/` — Board stackup notes, design rules, and KiCad layout files.
-- `📁 bom/` — Bill of Materials with part numbers, footprints, and notes.
-- `📁 fabrication/` — Gerber files, drill files, and assembly outputs.
-- `📁 docs/` — Notes, diagrams, and design decisions.
+### 1. Zero-Trust Access & Semantic Validation Architecture for OT Networks
+- **Stack:** Studio 5000 / Logix Emulate, RSLinx Classic, Factory I/O, GRAFCET (Levels 1 & 2), Ladder, Node-RED (with Remote-RED), Docker (`n8n_app`, `n8n_postgres`), n8n, JavaScript, Ollama, Telegram Bot OTP.
+- **Overview:** Designed a multi-layer OT security architecture for a simulated *Pick and Place XYZ* / robotic assembly cell, intercepting control commands and validating access/intent before enabling SCADA write actions, with role handling, short-lived OTP tokens via Telegram, and fail-safe write blocking if the gateway container goes down.
+
+### 2. Industrial MQTT Telemetry & Remote HMI with Node-RED and Azure
+- **Stack:** Node-RED, Mosquitto MQTT Broker (Port 1883), Microsoft Azure VM, HTML/CSS/JS Custom Dashboard.
+- **Overview:** Implemented MQTT publish/subscribe communication between local/simulated industrial workflows and an Azure virtual machine, including topic routing (`Paletizador/control`), custom HMI panel controls (`Start`, `Stop`, `Reset`, `Auto/Manual`), and logic handling in Node-RED.
+
+### 3. 4-Layer Mixed-Signal PCB Design (KiCad)
+- **Stack:** KiCad, Schematic Capture, 4-Layer PCB Layout, BOM & Fabrication Outputs.
+- **Overview:** Hardware design covering component placement, power and ground management, signal routing, and manufacturing deliverables.
+
+---
+
+## 📂 Repository Organization
+
+- `📁 schematics/` — Schematics and PDF exports.
+- `📁 layout/` — PCB stackup notes, design rules, and KiCad source files.
+- `📁 bom/` — Bill of Materials and component notes.
+- `📁 fabrication/` — Gerbers, drill files, and assembly outputs.
+- `📁 docs/` — Architecture diagrams, GRAFCET/flow notes, and project documentation.
 
 ---
 
 <div align="center">
 
-### 📊 Current Status
+### 📊 Availability & Location
 
-| Focus | Location | Availability |
+| Focus | Location | Status |
 | :---: | :---: | :---: |
-| **PCB Design, Embedded & Industrial Control** | **Bogotá, Colombia** | **Open to Entry-Level / Junior Roles & Selected Projects** |
+| **PCB / Embedded & Industrial Automation / IIoT** | **Bogotá, Colombia** | **Open to Junior / Entry-Level Roles** |
 
 ---
 
